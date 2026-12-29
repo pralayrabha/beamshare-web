@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beamshare &amp; PhoneStream — Direct Wireless File Sharing</title>
+    <meta
+      name="description"
+      content="Download Beamshare and PhoneStream for Android, Windows, and Linux. Fast, private, offline peer-to-peer file sharing and media streaming over your local Wi-Fi or hotspot."
+    />
+    <meta name="theme-color" content="#0b63f6" />
+    <meta property="og:title" content="Beamshare &amp; PhoneStream Downloads" />
+    <meta
+      property="og:description"
+      content="Share files directly across Android, Windows, and Linux without cloud uploads, accounts, or internet access."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/hero-devices.jpg" />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="apple-touch-icon" href="assets/beamshare-logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("beamshare-web-theme");
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches;
+          var theme = saved === "dark" || saved === "light" ? saved : prefersDark ? "dark" : "light";
+          document.documentElement.setAttribute("data-theme", theme);
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#downloads">Skip to downloads</a>
+
+    <!-- Sticky Site Header -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="Beamshare Home">
+          <img
+            src="assets/beamshare-logo.png"
+            alt=""
+            width="38"
+            height="38"
+            class="brand-logo"
+          />
+          <span class="brand-name">Beamshare</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="#downloads" class="nav-link">Downloads</a>
+          <a href="#all-versions" class="nav-link">All Versions</a>
+          <a href="#about" class="nav-link">About</a>
+          <button
+            type="button"
+            class="nav-link nav-btn"
+            data-open-privacy
+            id="nav-privacy-btn"
+          >
+            Privacy Policy
+          </button>
+          <a
+            href="https://github.com/pralayrabha/Beamshare"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="nav-link nav-external"
+            id="nav-feedback-link"
+          >
+            Feedback
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7" />
+              <path d="M8 7h9v9" />
+            </svg>
+          </a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#downloads" class="btn btn-sm btn-primary header-cta" id="header-download-btn">
+            Download
+          </a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="drawer-menu"
+          >
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- 3-Bar Slide-Over Drawer Menu -->
+    <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+    <aside
+      class="drawer"
+      id="drawer-menu"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Site menu"
+      hidden
+    >
+      <div class="drawer-head">
+        <div class="brand">
+          <img
+            src="assets/beamshare-logo.png"
+            alt=""
+            width="32"
+            height="32"
+            class="brand-logo"
+          />
+          <span class="brand-name">Beamshare</span>
+        </div>
+        <button
+          type="button"
+          class="icon-btn"
+          id="menu-close"
+          aria-label="Close menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <nav class="drawer-nav" aria-label="Menu links">
+        <a href="#downloads" class="drawer-item" data-drawer-close>
+          <span class="drawer-icon" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" x2="12" y1="15" y2="3" />
+            </svg>
+          </span>
+          <span class="drawer-text">
+            <strong>Downloads</strong>
+            <small>Choose Android, Windows, or Linux</small>
+          </span>
+        </a>
+
+        <a href="#all-versions" class="drawer-item" data-drawer-close>
+          <span class="drawer-icon" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2 2 7l10 5 10-5-10-5Z" />
+              <path d="m2 17 10 5 10-5" />
+              <path d="m2 12 10 5 10-5" />
+            </svg>
+          </span>
+          <span class="drawer-text">
+            <strong>All Versions &amp; Releases</strong>
+            <small>Browse every build and format</small>
+          </span>
+        </a>
+
+        <a href="#about" class="drawer-item" data-drawer-close>
+          <span class="drawer-icon" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M12 16v-4" />
+              <path d="M12 8h.01" />
+            </svg>
+          </span>
+          <span class="drawer-text">
+            <strong>About the Apps</strong>
+            <small>Features &amp; Beamshare vs PhoneStream</small>
+          </span>
+        </a>
+
+        <div class="drawer-divider" role="separator"></div>
+
+        <button
+          type="button"
+          class="drawer-item"
+          id="drawer-privacy-btn"
+          data-open-privacy
+        >
+          <span class="drawer-icon drawer-icon-safe" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+          </span>
+          <span class="drawer-text">
+            <strong>Privacy Policy</strong>
+            <small>Zero data collected · 100% offline</small>
+          </span>
+        </button>
+
+        <a
+          href="https://github.com/pralayrabha/Beamshare"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="drawer-item"
+          id="drawer-feedback-link"
+        >
+          <span class="drawer-icon" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg>
+          </span>
+          <span class="drawer-text">
+            <strong>Feedback</strong>
+            <small>Opens GitHub repository</small>
+          </span>
+          <svg class="drawer-ext" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7" />
+            <path d="M8 7h9v9" />
+          </svg>
+        </a>
+      </nav>
+
+      <div class="drawer-footer">
+        <button
+          type="button"
+          class="theme-switch"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+        >
+          <span class="theme-switch-label">
+            <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2m-7.07-15.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2m-3.07-7.07-1.41 1.41M6.34 17.66l-1.41 1.41" />
+            </svg>
+            <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+            <span id="theme-label">Dark mode</span>
+          </span>
+          <span class="switch-track" aria-hidden="true">
+            <span class="switch-thumb"></span>
+          </span>
+        </button>
+        <p class="drawer-note">
+          Beamshare &amp; PhoneStream are open-source local file sharing tools.
+        </p>
+      </div>
+    </aside>
+
+    <main id="top">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1>Share files directly across your devices.</h1>
+            <p class="hero-lead">
+              Fast, private wireless transfers between Android, Windows, and Linux over your local Wi-Fi or mobile hotspot — no cloud uploads, no accounts, and no internet required.
+            </p>
+            <div class="hero-actions">
+              <a href="#downloads" class="btn btn-lg btn-primary" id="hero-get-started">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" x2="12" y1="15" y2="3" />
+                </svg>
+                Choose your system
+              </a>
+              <a href="#about" class="btn btn-lg btn-secondary" id="hero-learn-more">
+                How it works
+              </a>
+            </div>
+            <ul class="hero-facts" aria-label="Key highlights">
+              <li>100% offline local transfers</li>
+              <li>Encrypted &amp; approval-gated</li>
+              <li>Zero tracking or accounts</li>
+            </ul>
+          </div>
+
+          <div class="hero-visual-wrap">
+            <figure class="hero-visual">
+              <img
+                src="assets/hero-devices.jpg"
+                alt="Direct wireless file transfer between a laptop and smartphone"
+                width="1280"
+                height="720"
+                loading="eager"
+                decoding="async"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- System Selection & Download Hub -->
+      <section class="section downloads-section" id="downloads">
+        <div class="container">
+          <div class="section-head">
+            <h2>Select your operating system</h2>
+            <p>
+              Pick your device below to get the right installers for both <strong>Beamshare</strong> and the optional <strong>PhoneStream</strong> companion app. Direct downloads require no sign-in.
+            </p>
+          </div>
+
+          <!-- Interactive System Selection Control -->
+          <div class="os-selector-wrap">
+            <div class="os-selector" role="tablist" aria-label="Operating system selection">
+              <button
+                type="button"
+                class="os-tab"
+                role="tab"
+                aria-selected="false"
+                aria-controls="download-panel"
+                data-os="android"
+                id="os-btn-android"
+              >
+                <svg class="os-icon" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M17.523 15.341a1 1 0 1 1 0-2 1 1 0 0 1 0 2m-11.046 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2m11.405-6.02 1.997-3.46a.416.416 0 0 0-.152-.567.416.416 0 0 0-.568.152L17.137 8.95a11.96 11.96 0 0 0-10.274 0L4.841 5.446a.417.417 0 0 0-.568-.152.416.416 0 0 0-.152.567l1.997 3.46C2.688 11.186.343 14.658 0 18.761h24c-.343-4.103-2.688-7.575-6.118-9.44" />
+                </svg>
+                <span class="os-label">Android</span>
+              </button>
+
+              <button
+                type="button"
+                class="os-tab"
+                role="tab"
+                aria-selected="true"
+                aria-controls="download-panel"
+                data-os="windows"
+                id="os-btn-windows"
+              >
+                <svg class="os-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M2 3.5 10.6 2.3v8.9H2zm9.8-1.4L22 .7v10.5H11.8zM2 12.6h8.6v9L2 20.4zm9.8 0H22v10.7l-10.2-1.4z" />
+                </svg>
+                <span class="os-label">Windows</span>
+              </button>
+
+              <button
+                type="button"
+                class="os-tab"
+                role="tab"
+                aria-selected="false"
+                aria-controls="download-panel"
+                data-os="linux"
+                id="os-btn-linux"
+              >
+                <svg class="os-icon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="14" x="2" y="3" rx="2" />
+                  <path d="m8 21 8 0" />
+                  <path d="M12 17v4" />
+                  <path d="m7 9 3 2-3 2" />
+                  <path d="M13 13h4" />
+                </svg>
+                <span class="os-label">Linux</span>
+              </button>
+            </div>
+            <p class="os-hint" id="os-detected-hint">
+              Showing installers for <strong id="selected-os-name">Windows (x64)</strong>
+            </p>
+          </div>
+
+          <!-- Dynamic Dual-App Download Cards -->
+          <div
+            class="download-panel"
+            id="download-panel"
+            role="tabpanel"
+            aria-live="polite"
+          >
+            <!-- Populated cleanly by app.js with static verified defaults -->
+          </div>
+
+          <div class="release-note" id="release-note">
+            <p>
+              <strong>Latest build</strong> · Updated <span id="release-updated">Dec 2026</span> ·
+              <span id="os-tip-text">Most users only need Beamshare; it already includes file sharing, history, and phone file streaming.</span>
+            </p>
+            <a
+              href="https://github.com/pralayrabha/Beamshare/releases"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-link"
+              id="view-all-releases-link"
+            >
+              Browse release archive on GitHub
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7" />
+                <path d="M8 7h9v9" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- All Versions & Formats Matrix -->
+      <section class="section all-versions-section" id="all-versions">
+        <div class="container">
+          <div class="section-head section-head-row">
+            <div>
+              <h2>All versions &amp; downloads</h2>
+              <p>Every package for Beamshare and PhoneStream across Android, Windows, and Linux.</p>
+            </div>
+            <div class="release-picker-wrap" id="release-picker-wrap" hidden>
+              <label for="release-select" class="sr-only">Select release version</label>
+              <select id="release-select" class="release-select" aria-label="Select release version"></select>
+            </div>
+          </div>
+
+          <div class="table-card">
+            <table class="versions-table" id="versions-table">
+              <thead>
+                <tr>
+                  <th scope="col">Application</th>
+                  <th scope="col">Platform</th>
+                  <th scope="col">Format</th>
+                  <th scope="col">Size</th>
+                  <th scope="col" class="col-action">Download</th>
+                </tr>
+              </thead>
+              <tbody id="versions-tbody">
+                <!-- Populated by app.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- About the Apps -->
+      <section class="section about-section" id="about">
+        <div class="container">
+          <div class="section-head">
+            <h2>Built for simple, private local sharing</h2>
+            <p>
+              Keep photos, videos, documents, and folders moving directly between your own devices — without uploading anything to the internet.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <article class="feature-item">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 20h.01" />
+                  <path d="M7 20v-4" />
+                  <path d="M12 20v-8" />
+                  <path d="M17 20V8" />
+                  <path d="M22 4v16" />
+                </svg>
+              </div>
+              <h3>Works offline</h3>
+              <p>Transfer directly over your home Wi-Fi or personal mobile hotspot. No mobile data or cloud storage needed.</p>
+            </article>
+
+            <article class="feature-item">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                </svg>
+              </div>
+              <h3>Encrypted &amp; consent-first</h3>
+              <p>Transfers use encrypted direct links, integrity checks, and require explicit approval before any file is accepted.</p>
+            </article>
+
+            <article class="feature-item">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+                  <path d="M3 3v5h5" />
+                  <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" />
+                  <path d="M16 16h5v5" />
+                </svg>
+              </div>
+              <h3>Resumable transfers</h3>
+              <p>Track real-time progress, speed, and ETA. Cancel cleanly anytime, or safely resume if a connection drops.</p>
+            </article>
+
+            <article class="feature-item">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="14" height="20" x="5" y="2" rx="2" ry="2" />
+                  <path d="M12 18h.01" />
+                </svg>
+              </div>
+              <h3>Phone file access &amp; streaming</h3>
+              <p>Browse your Android storage from a desktop and stream videos, music, and photos directly over your trusted local network.</p>
+            </article>
+          </div>
+
+          <!-- How It Works -->
+          <div class="steps-band">
+            <h3 class="band-title">How it works</h3>
+            <ol class="steps-grid">
+              <li class="step-item">
+                <span class="step-num">1</span>
+                <div>
+                  <h4>Connect to the same Wi-Fi</h4>
+                  <p>Place both devices on the same local Wi-Fi network or turn on a mobile hotspot.</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-num">2</span>
+                <div>
+                  <h4>Pick files &amp; select a device</h4>
+                  <p>Open Beamshare, choose files or folders to send, and pick the nearby receiver.</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-num">3</span>
+                <div>
+                  <h4>Approve &amp; transfer</h4>
+                  <p>Tap Accept on the receiving device to save and verify your files directly on-device.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Comparison: Beamshare vs PhoneStream -->
+          <div class="compare-grid">
+            <article class="compare-card">
+              <div class="compare-head">
+                <img src="assets/beamshare-logo.png" alt="" width="40" height="40" class="app-mark-img" />
+                <div>
+                  <h3>Beamshare</h3>
+                  <span class="compare-tag tag-recommended">Recommended for most users</span>
+                </div>
+              </div>
+              <p>The complete cross-platform app with everything built in for everyday sharing between phones and computers.</p>
+              <ul class="check-list">
+                <li>Send &amp; receive files and folders</li>
+                <li>Local transfer history</li>
+                <li>Built-in Android File Access &amp; media streaming</li>
+                <li>Light &amp; dark appearance</li>
+              </ul>
+            </article>
+
+            <article class="compare-card">
+              <div class="compare-head">
+                <span class="phonestream-mark" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="12" height="18" x="3" y="3" rx="2.5" />
+                    <path d="M9 17h.01" />
+                    <path d="M18.5 8.5a4.5 4.5 0 0 1 0 7" />
+                    <path d="M21.2 6a8 8 0 0 1 0 12" />
+                  </svg>
+                </span>
+                <div>
+                  <h3>PhoneStream</h3>
+                  <span class="compare-tag">Optional companion</span>
+                </div>
+              </div>
+              <p>A lightweight standalone explorer for users who specifically want a minimal desktop client or background Android service.</p>
+              <ul class="check-list">
+                <li>Small, fast standalone desktop explorer</li>
+                <li>Android background foreground service</li>
+                <li>Temporary pairing PIN on trusted local Wi-Fi</li>
+                <li>Direct browsing and media playback</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Privacy Highlight Band -->
+      <section class="section privacy-band" id="privacy-summary">
+        <div class="container">
+          <div class="privacy-card">
+            <div class="privacy-card-body">
+              <div class="privacy-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </div>
+              <div>
+                <h2>Your files stay strictly on your devices.</h2>
+                <p>
+                  Beamshare and PhoneStream collect zero personal data, analytics, crash logs, or telemetry. No ads, no accounts, and no cloud relays — ever.
+                </p>
+              </div>
+            </div>
+            <div class="privacy-card-actions">
+              <button
+                type="button"
+                class="btn btn-secondary"
+                data-open-privacy
+                id="band-privacy-btn"
+              >
+                Read Privacy Policy
+              </button>
+              <a
+                href="https://github.com/pralayrabha/Beamshare"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost"
+                id="band-feedback-link"
+              >
+                Send Feedback on GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img src="assets/beamshare-logo.png" alt="" width="26" height="26" class="brand-logo" />
+          <span><strong>Beamshare</strong> &amp; PhoneStream</span>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#downloads">Downloads</a>
+          <a href="#all-versions">All Versions</a>
+          <button type="button" class="footer-link-btn" data-open-privacy id="footer-privacy-btn">
+            Privacy Policy
+          </button>
+          <a
+            href="https://github.com/pralayrabha/Beamshare"
+            target="_blank"
+            rel="noopener noreferrer"
+            id="footer-feedback-link"
+          >
+            Feedback (GitHub)
+          </a>
+        </nav>
+
+        <p class="footer-copy">Direct local sharing · No cloud · Open source</p>
+      </div>
+    </footer>
+
+    <!-- Privacy Policy Modal -->
+    <div class="modal-backdrop" id="privacy-backdrop" hidden></div>
+    <section
+      class="modal"
+      id="privacy-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="privacy-modal-title"
+      hidden
+    >
+      <div class="modal-head">
+        <div>
+          <h2 id="privacy-modal-title">Privacy Policy</h2>
+          <p class="modal-subtitle">
+            Applies to Beamshare and PhoneStream on Android, Windows, and Linux.
+          </p>
+        </div>
+        <button
+          type="button"
+          class="icon-btn"
+          id="privacy-close"
+          aria-label="Close privacy policy"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="policy-callout">
+          <strong>We do not collect any type of data.</strong> No personal information, files, file names, usage analytics, crash reports, advertising IDs, location history, or device telemetry are collected, uploaded, sold, or shared.
+        </div>
+
+        <div class="policy-grid">
+          <div class="policy-block">
+            <h3>Offline local transfers</h3>
+            <p>
+              All transfers travel strictly device-to-device over your local Wi-Fi network or mobile hotspot. There are no cloud servers, user accounts, or third-party relays involved.
+            </p>
+          </div>
+
+          <div class="policy-block">
+            <h3>Security &amp; receiver consent</h3>
+            <p>
+              Direct Send and Receive transfers use encrypted connections with integrity checks and require explicit approval on the receiving device before files transfer. File Access and PhoneStream use a temporary pairing PIN — use them only on trusted Wi-Fi or your personal hotspot.
+            </p>
+          </div>
+
+          <div class="policy-block">
+            <h3>Permissions explained</h3>
+            <ul>
+              <li><strong>Local network:</strong> Used solely to discover nearby devices on your Wi-Fi or hotspot.</li>
+              <li><strong>All files access (Android, optional):</strong> Used only when you choose to share your phone storage with your own device.</li>
+              <li><strong>Notifications (optional):</strong> Alerts you about incoming requests and active transfers.</li>
+            </ul>
+          </div>
+
+          <div class="policy-block">
+            <h3>Local storage &amp; control</h3>
+            <p>
+              Your preferences, device name, download folder, and transfer history stay strictly on your own device. You can clear history or temporary cached files anytime, and uninstalling removes all app data.
+            </p>
+          </div>
+        </div>
+
+        <div class="policy-fineprint">
+          <p>
+            <strong>Third-party services &amp; external links:</strong> The apps contain no third-party ads or trackers. Only when you tap <strong>Feedback</strong> or a GitHub link will your browser open GitHub, which follows GitHub&apos;s own privacy policy.
+          </p>
+          <p>
+            <strong>Children&apos;s privacy:</strong> Because no data is collected from anyone, no information from children or adults is gathered or retained.
+          </p>
+          <p>
+            <strong>Contact &amp; questions:</strong> You can review the project, submit feedback, or ask privacy questions directly on GitHub.
+          </p>
+        </div>
+      </div>
+
+      <div class="modal-foot">
+        <button type="button" class="btn btn-secondary" id="privacy-done-btn">Close</button>
+        <a
+          href="https://github.com/pralayrabha/Beamshare"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary"
+          id="privacy-github-link"
+        >
+          Open GitHub Repository
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7" />
+            <path d="M8 7h9v9" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
