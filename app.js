@@ -33,14 +33,14 @@
   const STATIC_RELEASE = {
     tag: "latest",
     name: "Latest Release",
-    updatedAt: "2026-12-30T09:10:19Z",
+    updatedAt: "2026-12-30T17:04:32Z",
     assets: [
       {
         app: "beamshare",
         os: "android",
         label: "Android APK",
         filename: "Beamshare-Android.apk",
-        size: 229476593,
+        size: 231267105,
         recommended: true,
         url: BASE_DL + "Beamshare-Android.apk",
       },
@@ -49,7 +49,7 @@
         os: "android",
         label: "Android APK (Background Service)",
         filename: "X-Share-Android.apk",
-        size: 18773172,
+        size: 19033828,
         recommended: true,
         url: BASE_DL + "X-Share-Android.apk",
       },
@@ -58,7 +58,7 @@
         os: "windows",
         label: "Windows Installer (.exe)",
         filename: "Beamshare-Windows-x64-Setup.exe",
-        size: 3387797,
+        size: 3385776,
         recommended: true,
         url: BASE_DL + "Beamshare-Windows-x64-Setup.exe",
       },
@@ -76,7 +76,7 @@
         os: "windows",
         label: "Windows Portable (.exe)",
         filename: "Beamshare-Windows-x64-Portable.exe",
-        size: 9671168,
+        size: 9669632,
         recommended: false,
         url: BASE_DL + "Beamshare-Windows-x64-Portable.exe",
       },
@@ -85,7 +85,7 @@
         os: "windows",
         label: "Windows Desktop (.exe)",
         filename: "X-Share-Windows-x64.exe",
-        size: 8505344,
+        size: 8544256,
         recommended: true,
         url: BASE_DL + "X-Share-Windows-x64.exe",
       },
@@ -94,7 +94,7 @@
         os: "linux",
         label: "Linux AppImage (.AppImage)",
         filename: "Beamshare-Linux-x64.AppImage",
-        size: 88914424,
+        size: 88918520,
         recommended: true,
         url: BASE_DL + "Beamshare-Linux-x64.AppImage",
       },
@@ -103,7 +103,7 @@
         os: "linux",
         label: "Debian / Ubuntu (.deb)",
         filename: "Beamshare-Linux-x64.deb",
-        size: 5669030,
+        size: 5666772,
         recommended: false,
         url: BASE_DL + "Beamshare-Linux-x64.deb",
       },
@@ -112,7 +112,7 @@
         os: "linux",
         label: "Linux Standalone Binary",
         filename: "X-Share-Linux-x64",
-        size: 12580536,
+        size: 12609720,
         recommended: true,
         url: BASE_DL + "X-Share-Linux-x64",
       },
@@ -280,7 +280,7 @@
     const mark =
       appKey === "beamshare"
         ? '<img src="assets/beamshare-logo.png" alt="Beamshare icon" width="52" height="52" class="app-mark-img" />'
-        : '<img src="assets/xshare-logo.png" alt="X-Share icon" width="52" height="52" class="app-mark-img" />';
+        : '<img src="assets/xshare-logo.png?v=2" alt="X-Share icon" width="52" height="52" class="app-mark-img" />';
 
     const btnClass = isPrimary ? "btn btn-primary primary-download-btn" : "btn btn-secondary primary-download-btn";
 

@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: beamshare-web
+    name: xshare
     runtime: static
     buildCommand: ""
     staticPublishPath: .
