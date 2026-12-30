@@ -439,24 +439,24 @@ p {
   border-radius: var(--radius-xl);
   overflow: hidden;
   border: 1px solid var(--border);
-  background: #ffffff;
+  background: #f4f7fc;
   box-shadow: var(--shadow-lg);
-  aspect-ratio: 1200 / 630;
+  aspect-ratio: 16 / 9;
 }
 
 .hero-visual img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
 }
 
 [data-theme="dark"] .hero-visual {
   border-color: rgba(148, 163, 184, 0.24);
-  background: #ffffff;
+  background: #dce5f2;
 }
 
 [data-theme="dark"] .hero-visual img {
-  filter: brightness(0.95) contrast(1.03);
+  filter: brightness(0.86) contrast(1.04) saturate(1.08);
 }
 
 /* Sections */
