@@ -1,6 +1,6 @@
-# Beamshare & X-Share Website
+# X-Share Website
 
-Static download website for [Beamshare](https://github.com/pralayrabha/Beamshare) and X-Share (formerly PhoneStream).
+Static download website for **X-Share** (formerly PhoneStream) and [Beamshare](https://github.com/pralayrabha/Beamshare).
 
 ## Features
 - Operating system selector (Android, Windows, Linux) showing downloads for both Beamshare and X-Share.
