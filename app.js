@@ -3,29 +3,29 @@
 
   const REPO_URL = "https://github.com/pralayrabha/Beamshare";
   const RELEASES_API = "https://api.github.com/repos/pralayrabha/Beamshare/releases?per_page=20";
-  const BASE_DL = "https://github.com/pralayrabha/Beamshare/releases/latest/download/";
+  const BASE_DL = "https://github.com/pralayrabha/Beamshare/releases/download/latest/";
 
   const OS_META = {
     android: {
       label: "Android",
       fullLabel: "Android (APK)",
-      tip: "On Android, grant All files access in Settings when you want to browse and share your phone storage via File Access.",
+      tip: "On Android, grant All files access in Settings when you want to browse and share your phone storage via File Access or X-Share.",
       beamReq: "Android phone or tablet · Direct APK install",
-      streamReq: "Android phone or tablet · Background service APK",
+      xshareReq: "Android phone or tablet · Background service APK",
     },
     windows: {
       label: "Windows",
       fullLabel: "Windows (x64)",
       tip: "Most Windows users should pick Beamshare Setup (.exe). Use Portable if you prefer not to run an installer.",
       beamReq: "Windows 10 / 11 · 64-bit (x64)",
-      streamReq: "Windows 10 / 11 · Standalone desktop .exe",
+      xshareReq: "Windows 10 / 11 · Standalone desktop .exe",
     },
     linux: {
       label: "Linux",
       fullLabel: "Linux (x64)",
       tip: "On Debian/Ubuntu, install the .deb package. On other distributions, make the AppImage executable and run it.",
       beamReq: "Linux 64-bit (x64) · AppImage or .deb",
-      streamReq: "Linux 64-bit (x64) · Standalone executable",
+      xshareReq: "Linux 64-bit (x64) · Standalone executable",
     },
   };
 
@@ -33,32 +33,32 @@
   const STATIC_RELEASE = {
     tag: "latest",
     name: "Latest Release",
-    updatedAt: "2026-12-29T12:05:00Z",
+    updatedAt: "2026-12-30T09:10:19Z",
     assets: [
       {
         app: "beamshare",
         os: "android",
         label: "Android APK",
         filename: "Beamshare-Android.apk",
-        size: 221450609,
+        size: 229476593,
         recommended: true,
         url: BASE_DL + "Beamshare-Android.apk",
       },
       {
-        app: "phonestream",
+        app: "xshare",
         os: "android",
         label: "Android APK (Background Service)",
-        filename: "PhoneStream-Android.apk",
-        size: 18264362,
+        filename: "X-Share-Android.apk",
+        size: 18773172,
         recommended: true,
-        url: BASE_DL + "PhoneStream-Android.apk",
+        url: BASE_DL + "X-Share-Android.apk",
       },
       {
         app: "beamshare",
         os: "windows",
         label: "Windows Installer (.exe)",
         filename: "Beamshare-Windows-x64-Setup.exe",
-        size: 3317498,
+        size: 3387797,
         recommended: true,
         url: BASE_DL + "Beamshare-Windows-x64-Setup.exe",
       },
@@ -67,7 +67,7 @@
         os: "windows",
         label: "Windows MSI Package (.msi)",
         filename: "Beamshare-Windows-x64.msi",
-        size: 4608000,
+        size: 4681728,
         recommended: false,
         url: BASE_DL + "Beamshare-Windows-x64.msi",
       },
@@ -76,25 +76,25 @@
         os: "windows",
         label: "Windows Portable (.exe)",
         filename: "Beamshare-Windows-x64-Portable.exe",
-        size: 9576448,
+        size: 9671168,
         recommended: false,
         url: BASE_DL + "Beamshare-Windows-x64-Portable.exe",
       },
       {
-        app: "phonestream",
+        app: "xshare",
         os: "windows",
         label: "Windows Desktop (.exe)",
-        filename: "PhoneStream-Windows-x64.exe",
-        size: 8278528,
+        filename: "X-Share-Windows-x64.exe",
+        size: 8505344,
         recommended: true,
-        url: BASE_DL + "PhoneStream-Windows-x64.exe",
+        url: BASE_DL + "X-Share-Windows-x64.exe",
       },
       {
         app: "beamshare",
         os: "linux",
         label: "Linux AppImage (.AppImage)",
         filename: "Beamshare-Linux-x64.AppImage",
-        size: 88836600,
+        size: 88914424,
         recommended: true,
         url: BASE_DL + "Beamshare-Linux-x64.AppImage",
       },
@@ -103,18 +103,18 @@
         os: "linux",
         label: "Debian / Ubuntu (.deb)",
         filename: "Beamshare-Linux-x64.deb",
-        size: 5584576,
+        size: 5669030,
         recommended: false,
         url: BASE_DL + "Beamshare-Linux-x64.deb",
       },
       {
-        app: "phonestream",
+        app: "xshare",
         os: "linux",
         label: "Linux Standalone Binary",
-        filename: "PhoneStream-Linux-x64",
-        size: 12389048,
+        filename: "X-Share-Linux-x64",
+        size: 12580536,
         recommended: true,
-        url: BASE_DL + "PhoneStream-Linux-x64",
+        url: BASE_DL + "X-Share-Linux-x64",
       },
     ],
   };
@@ -189,7 +189,7 @@
     const lower = name.toLowerCase();
     let app = null;
     if (lower.startsWith("beamshare-")) app = "beamshare";
-    else if (lower.startsWith("phonestream-")) app = "phonestream";
+    else if (lower.startsWith("x-share-") || lower.startsWith("phonestream-")) app = "xshare";
     else return null;
 
     let os = null;
@@ -203,7 +203,7 @@
     if (app === "beamshare" && os === "android") {
       label = "Android APK";
       recommended = true;
-    } else if (app === "phonestream" && os === "android") {
+    } else if (app === "xshare" && os === "android") {
       label = "Android APK (Background Service)";
       recommended = true;
     } else if (app === "beamshare" && lower.includes("setup")) {
@@ -213,7 +213,7 @@
       label = "Windows MSI Package (.msi)";
     } else if (app === "beamshare" && lower.includes("portable")) {
       label = "Windows Portable (.exe)";
-    } else if (app === "phonestream" && os === "windows") {
+    } else if (app === "xshare" && os === "windows") {
       label = "Windows Desktop (.exe)";
       recommended = true;
     } else if (app === "beamshare" && lower.endsWith(".appimage")) {
@@ -221,7 +221,7 @@
       recommended = true;
     } else if (app === "beamshare" && lower.endsWith(".deb")) {
       label = "Debian / Ubuntu (.deb)";
-    } else if (app === "phonestream" && os === "linux") {
+    } else if (app === "xshare" && os === "linux") {
       label = "Linux Standalone Binary";
       recommended = true;
     }
@@ -265,18 +265,6 @@
     );
   }
 
-  function phoneStreamMarkSvg() {
-    return (
-      '<span class="phonestream-mark" aria-hidden="true">' +
-      '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
-      '<rect width="12" height="18" x="3" y="3" rx="2.5"/>' +
-      '<path d="M9 17h.01"/>' +
-      '<path d="M18.5 8.5a4.5 4.5 0 0 1 0 7"/>' +
-      '<path d="M21.2 6a8 8 0 0 1 0 12"/>' +
-      "</svg></span>"
-    );
-  }
-
   function sortAssets(list) {
     return list.slice().sort(function (a, b) {
       if (a.recommended !== b.recommended) return a.recommended ? -1 : 1;
@@ -292,7 +280,7 @@
     const mark =
       appKey === "beamshare"
         ? '<img src="assets/beamshare-logo.png" alt="Beamshare icon" width="52" height="52" class="app-mark-img" />'
-        : phoneStreamMarkSvg();
+        : '<img src="assets/xshare-logo.png" alt="X-Share icon" width="52" height="52" class="app-mark-img" />';
 
     const btnClass = isPrimary ? "btn btn-primary primary-download-btn" : "btn btn-secondary primary-download-btn";
 
@@ -399,7 +387,7 @@
       extrasHtml +
       '<div class="app-card-foot">' +
       "<span>" +
-      escapeHtml(appKey === "beamshare" ? OS_META[selectedOs].beamReq : OS_META[selectedOs].streamReq) +
+      escapeHtml(appKey === "beamshare" ? OS_META[selectedOs].beamReq : OS_META[selectedOs].xshareReq) +
       "</span>" +
       footCopyBtn +
       "</div></article>"
@@ -421,8 +409,8 @@
     const beamAssets = activeRelease.assets.filter(function (a) {
       return a.app === "beamshare" && a.os === selectedOs;
     });
-    const streamAssets = activeRelease.assets.filter(function (a) {
-      return a.app === "phonestream" && a.os === selectedOs;
+    const xshareAssets = activeRelease.assets.filter(function (a) {
+      return a.app === "xshare" && a.os === selectedOs;
     });
 
     const beamCard = buildAppCard({
@@ -437,21 +425,21 @@
       isPrimary: true,
     });
 
-    const streamCard = buildAppCard({
-      appKey: "phonestream",
-      title: "PhoneStream",
+    const xshareCard = buildAppCard({
+      appKey: "xshare",
+      title: "X-Share",
       subtitle: "Standalone companion for " + meta.label,
       badge: "Optional",
       badgeClass: "tag-optional",
       description:
         selectedOs === "android"
-          ? "Optional lightweight Android background service dedicated to browsing phone files and streaming media to your computer."
-          : "Optional compact standalone desktop explorer for browsing your phone files and streaming videos, music, and photos over Wi-Fi.",
-      assets: streamAssets,
+          ? "Optional lightweight Android background service (formerly PhoneStream) with PC Direct Transfer, folder and full storage sharing, and direct media streaming."
+          : "Optional compact standalone desktop explorer (formerly PhoneStream) for browsing your phone files and streaming videos, music, and photos over Wi-Fi.",
+      assets: xshareAssets,
       isPrimary: false,
     });
 
-    downloadPanel.innerHTML = beamCard + streamCard;
+    downloadPanel.innerHTML = beamCard + xshareCard;
 
     if (animate) {
       downloadPanel.classList.remove("is-switching");
@@ -462,7 +450,7 @@
 
   function renderVersionsTable() {
     const osOrder = { android: 0, windows: 1, linux: 2 };
-    const appOrder = { beamshare: 0, phonestream: 1 };
+    const appOrder = { beamshare: 0, xshare: 1 };
 
     const rows = activeRelease.assets.slice().sort(function (a, b) {
       if (appOrder[a.app] !== appOrder[b.app]) return appOrder[a.app] - appOrder[b.app];
@@ -474,7 +462,7 @@
     versionsTbody.innerHTML = rows
       .map(function (asset) {
         const isBeam = asset.app === "beamshare";
-        const appName = isBeam ? "Beamshare" : "PhoneStream";
+        const appName = isBeam ? "Beamshare" : "X-Share";
         const dotClass = isBeam ? "beam" : "stream";
         const osLabel = OS_META[asset.os] ? OS_META[asset.os].label : asset.os;
         return (
